@@ -209,6 +209,7 @@ function head_to_dict(filename::String)
         end
         
         header["snap_format"] = snap_format
+        header["BigEndianness"] = Int32(swap)
         header["PartTypes"] = ["PartType0", "PartType1", "PartType2",
                                    "PartType3", "PartType4", "PartType5"]
 
